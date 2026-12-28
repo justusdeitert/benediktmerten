@@ -12,6 +12,7 @@
         "preview": "vite preview"
     },
     "devDependencies": {
+        "@unocss/preset-web-fonts": "66.6.0",
         "@unocss/preset-wind3": "^66.6.7",
         "@unocss/reset": "^66.6.0",
         "unocss": "^66.6.0",

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Impressum – Benedikt Merten</title>
+        <meta name="robots" content="noindex, follow">
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    </head>
+    <body class="bg-white dark:bg-[#0a0a0a] text-primary dark:text-[#e5e5e5] font-sans antialiased transition-colors duration-300">
+        <!-- Dark Mode Toggle -->
+        <button
+            id="theme-toggle"
+            type="button"
+            class="fixed top-6 right-6 md:top-8 md:right-8 p-2 rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-200 z-50"
+            aria-label="Toggle dark mode"
+        >
+            <svg class="w-5 h-5 hidden dark:block text-[#e5e5e5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <svg class="w-5 h-5 block dark:hidden text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+        </button>
+
+        <main class="relative min-h-screen px-6 py-16 md:px-12 md:py-24 lg:px-24">
+            <article class="max-w-xl">
+                <header class="mb-10 md:mb-12">
+                    <a href="/" class="link-hover inline-flex items-center gap-2 text-xs md:text-sm font-medium tracking-wide uppercase text-secondary dark:text-[#999999]">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                        </svg>
+                        Benedikt Merten
+                    </a>
+                </header>
+
+                <section class="legal space-y-6 text-sm md:text-base leading-relaxed">
+                    <h1 class="text-lg md:text-xl font-medium">Impressum</h1>
+
+                    <div>
+                        <h2 class="font-medium mt-8 mb-2">Angaben gemäß § 5 DDG</h2>
+                        <p>
+                            Benedikt Merten<br>
+                            Blockdammweg 75<br>
+                            10318 Berlin
+                        </p>
+                    </div>
+
+                    <div>
+                        <h2 class="font-medium mt-8 mb-2">Kontakt</h2>
+                        <p>
+                            Telefon: <a href="tel:+4917631148006" class="link-hover underline">+49 176 311 48006</a><br>
+                            E-Mail: <a href="mailto:hello@benediktmerten.com" class="link-hover underline">hello@benediktmerten.com</a>
+                        </p>
+                    </div>
+                </section>
+
+            </article>
+            <nav class="absolute bottom-6 right-6 md:bottom-8 md:right-8 flex gap-6 text-xs text-secondary dark:text-[#999999]" lang="de">
+                <a href="/impressum/" class="link-hover">Impressum</a>
+                <a href="/datenschutz/" class="link-hover">Datenschutz</a>
+            </nav>
+        </main>
+
+        <script type="module" src="/src/main.js"></script>
+    </body>
+</html>

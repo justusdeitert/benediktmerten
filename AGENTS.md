@@ -19,6 +19,8 @@ Personal portfolio website for Benedikt Merten, Executive Creative Producer, Ber
 
 ```text
 index.html          Main entry point with all markup, meta tags and structured data
+impressum/          Legal notice page
+datenschutz/        Privacy policy page
 src/main.js         JS entry (dark mode toggle, interactions)
 src/style.css       Global styles
 uno.config.js       UnoCSS config (presets, theme colors, shortcuts)
@@ -39,7 +41,7 @@ public/             Static assets (favicon, og-image, etc.)
 
 - No framework, no TypeScript. Plain HTML + JS + UnoCSS utility classes.
 - Dark mode is a `dark` class on `<html>`, toggled in `src/main.js`. UnoCSS runs `presetWind3` with `dark: 'class'`.
-- Google Fonts are loaded through `presetWebFonts`.
+- Inter is loaded through `presetWebFonts` with the local font processor: the build downloads it to `public/assets/fonts/`, so visitors never connect to Google.
 - 4-space indentation throughout.
 
 ## Before you finish a task
